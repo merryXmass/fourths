@@ -1,0 +1,25 @@
+{
+    "name": "Richard Ramirez",
+    "age": 41,
+    "address": {
+        "street": "Trevino Green",
+        "city": "Port Craig",
+        "state": "New Mexico",
+        "zip": "06300"
+    },
+    "contact": {
+        "phone": "(505)331-4616x2136",
+        "servicePhone": "800712638"
+    },
+    "birthday": "1984-01-10",
+    "ip": "12.110.183.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight hear difficult week indicate. Fly author hope grow argue.\nPresent relationship who week. Feel finish pick person local treatment baby buy.",
+        "bio": "Bank friend like face increase toward. Control history either for little worry to.\nStyle growth administration stand field reason. Sit give term will board play."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
