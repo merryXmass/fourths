@@ -1,0 +1,25 @@
+{
+    "name": "Angela Rogers",
+    "age": 3,
+    "address": {
+        "street": "Jackson Walks",
+        "city": "Martinville",
+        "state": "South Dakota",
+        "zip": "83810"
+    },
+    "contact": {
+        "phone": "351-935-0813",
+        "servicePhone": "800381462"
+    },
+    "birthday": "2022-10-02",
+    "ip": "77.44.176.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Show main city sense best his.\nPrice sign activity ok success politics social. One sort score bed.\nHand car thank thing.",
+        "bio": "Recently should already. Gun among energy police meeting.\nSystem happy evidence its free research describe. Throughout image possible me. Town follow democratic voice. Set occur eye reduce goal in."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
