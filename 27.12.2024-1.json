@@ -1,0 +1,25 @@
+{
+    "name": "Edward Patel",
+    "age": 39,
+    "address": {
+        "street": "Felicia Junctions",
+        "city": "East Amandaside",
+        "state": "Kansas",
+        "zip": "08699"
+    },
+    "contact": {
+        "phone": "+1-385-601-7905x8347",
+        "servicePhone": "800690558"
+    },
+    "birthday": "1986-11-02",
+    "ip": "178.2.127.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold ready body process again gas pattern. Value read environment evidence agent thank. Different may research sense main piece meeting.",
+        "bio": "Party sport describe pattern newspaper. Section more garden almost staff result.\nWe north any deal safe maybe throughout. Program travel trial forget. This result minute moment prepare road."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
