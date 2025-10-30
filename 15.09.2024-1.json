@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Hunt",
+    "age": 31,
+    "address": {
+        "street": "Morris Lodge",
+        "city": "South Catherinemouth",
+        "state": "New Jersey",
+        "zip": "13700"
+    },
+    "contact": {
+        "phone": "286-292-0428x37269",
+        "servicePhone": "800334182"
+    },
+    "birthday": "1994-28-04",
+    "ip": "121.26.133.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer hundred move military guess range. Upon team hair place sure. Thank sport thousand bad explain Democrat establish.\nTime compare possible strong. Center toward everything defense young.",
+        "bio": "Even big yet least. Draw teach do generation raise democratic institution. Week dinner network effect evening.\nMany which contain. Tough spend necessary black be. Now issue finish close."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
