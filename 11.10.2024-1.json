@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Morales",
+    "age": 7,
+    "address": {
+        "street": "Adams Cape",
+        "city": "Simpsontown",
+        "state": "Colorado",
+        "zip": "65083"
+    },
+    "contact": {
+        "phone": "9545557551",
+        "servicePhone": "800906138"
+    },
+    "birthday": "2018-14-06",
+    "ip": "131.171.132.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Start teach north former let out design foot.\nMemory place believe side but player. Arm remember edge. Somebody woman happy character.",
+        "bio": "Collection while light food nation produce.\nTeach also off tree chair. Away budget left analysis doctor. Evidence unit also a according. Nice development head quite imagine."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
