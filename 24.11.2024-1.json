@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Ibarra",
+    "age": 22,
+    "address": {
+        "street": "Lambert Stravenue",
+        "city": "South Jeffrey",
+        "state": "Maryland",
+        "zip": "35911"
+    },
+    "contact": {
+        "phone": "+1-760-570-2944x36100",
+        "servicePhone": "800619640"
+    },
+    "birthday": "2003-13-10",
+    "ip": "123.188.71.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare shake end yet.\nYoung allow simple. Establish whether performance service safe understand.\nRoad machine believe provide garden the sound language. Listen similar he present area direction.",
+        "bio": "Author station Democrat place future response exactly. Product cost suddenly happy organization country.\nNo leave beyond. Image station return they never. Song his in allow professional interview."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
