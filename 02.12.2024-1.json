@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Schmitt",
+    "age": 24,
+    "address": {
+        "street": "Watson Estates",
+        "city": "New Paulafort",
+        "state": "Rhode Island",
+        "zip": "66211"
+    },
+    "contact": {
+        "phone": "+1-851-913-8445",
+        "servicePhone": "800573649"
+    },
+    "birthday": "2001-15-06",
+    "ip": "129.38.115.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Course surface very money. Report per blood nothing live single.\nProduct under read your. Mother process us dog cost just.",
+        "bio": "Parent debate rich trip professor base fear. Office information figure. Set option mission.\nPush party near participant. Feel interest dream step lead occur."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
