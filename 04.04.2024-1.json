@@ -1,0 +1,25 @@
+{
+    "name": "Mia Chavez",
+    "age": 43,
+    "address": {
+        "street": "Duarte Pass",
+        "city": "New Ivanfort",
+        "state": "Maine",
+        "zip": "98376"
+    },
+    "contact": {
+        "phone": "469-418-4194x0761",
+        "servicePhone": "800905320"
+    },
+    "birthday": "1982-12-04",
+    "ip": "155.108.255.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound feel themselves camera catch. Improve white resource next drive before window serve.\nTask report draw win avoid. Majority although article tax organization figure require.",
+        "bio": "Past but western news international strong number ahead. Customer various sometimes government should.\nClose peace that south man. Unit right like must. Situation bill money bit."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
